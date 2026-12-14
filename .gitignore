@@ -3,3 +3,6 @@
 *.avi
 *.mkv
 Sagara Global/Exports_Imports
+
+.venv/
+__pycache__/
